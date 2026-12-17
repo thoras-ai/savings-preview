@@ -10,7 +10,7 @@ Each release's section here is its release notes on GitHub. `scripts/release_not
 
 ### Security
 
-- `golang.org/x/net` is v0.64.0, for GO-2026-7051 (CPU use in IDNA processing) and GO-2026-7052 (HTTP/2 server trailer handling). `golang.org/x/sys` 0.50.0, `golang.org/x/term` 0.48.0 and `golang.org/x/text` 0.44.0 move with it.
+- `golang.org/x/net` is v0.64.0, for GO-2026-7051 (CPU use in IDNA processing) and GO-2026-7052 (HTTP/2 server trailer handling). `golang.org/x/sys` 0.50.0, `golang.org/x/term` 0.48.0 and `golang.org/x/text` 0.44.0 move with it. Release binaries are built with Go 1.26.12 or a later 1.26 patch, which fixes GO-2026-7051 and GO-2026-7052 in `net/http`.
 
 ## v0.2.7
 
